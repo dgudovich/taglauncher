@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+assets/app-catalog
+assets/app-catalog-*
+raycast-env.d.ts
+.DS_Store
+*.log

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 384" width="1080" height="384" role="img" aria-labelledby="title desc">
+  <title id="title">One app, two categories</title>
+  <desc id="desc">The Finder tags Design and Work put Canvas in both Design and Work in Raycast.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172635"/><stop offset="1" stop-color="#121223"/></linearGradient>
+    <linearGradient id="mark" x2="1" y2="1"><stop stop-color="#b0ffe1"/><stop offset="1" stop-color="#5abaff"/></linearGradient>
+    <path id="tag" d="M1 1h11l11 11-11 11L1 12Z M6 6h1v1H6Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+  </defs>
+  <rect width="1080" height="384" rx="24" fill="url(#bg)"/>
+  <g font-family="system-ui,sans-serif" fill="#fafaff">
+    <g font-size="16" letter-spacing="3" font-weight="600" fill="#a0b6ca">
+      <text x="66" y="68">FINDER TAGS</text><text x="596" y="68">TAGLAUNCHER</text>
+    </g>
+    <rect x="64" y="100" width="366" height="210" rx="18" fill="#243342" stroke="#435367"/>
+    <rect x="96" y="133" width="60" height="60" rx="16" fill="url(#mark)"/>
+    <path d="M108 174l16-25 8 13 6-7 8 19Z" fill="#193545"/>
+    <text x="177" y="173" font-size="30" font-weight="600">Canvas.app</text>
+    <g font-size="20" font-weight="500">
+      <rect x="94" y="226" width="150" height="46" rx="23" fill="#124b48"/>
+      <text x="169" y="256" text-anchor="middle" fill="#91f7d8">Design</text>
+      <rect x="258" y="226" width="138" height="46" rx="23" fill="#41365d"/>
+      <text x="327" y="256" text-anchor="middle" fill="#d2bbff">Work</text>
+    </g>
+    <path d="M484 205h54m-17-17 17 17-17 17" stroke="#91f7d8" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none"/>
+    <rect x="594" y="100" width="422" height="210" rx="18" fill="#202030" stroke="#414357"/>
+    <text x="625" y="144" font-size="20" fill="#b9bbcc">Search all applications…</text>
+    <path d="M595 166h420" stroke="#414357"/>
+    <rect x="607" y="178" width="396" height="56" rx="10" fill="#323549"/>
+    <use href="#tag" x="626" y="194" color="#91f7d8"/><use href="#tag" x="626" y="256" color="#d2bbff"/>
+    <g font-size="23"><text x="670" y="214">Design</text><text x="670" y="276">Work</text></g>
+    <g font-size="20" fill="#b9bbcc" text-anchor="end"><text x="978" y="213">1</text><text x="978" y="275">1</text></g>
+  </g>
+</svg>

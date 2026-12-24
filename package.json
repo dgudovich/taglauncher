@@ -1,0 +1,61 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "taglauncher",
+  "title": "TagLauncher",
+  "description": "Launch apps by Finder tag. Hide a shared prefix in Raycast while keeping your Finder tags intact.",
+  "icon": "extension-icon.png",
+  "author": "dgudovich",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Productivity",
+    "System"
+  ],
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "browse-apps",
+      "title": "Browse Apps by Tag",
+      "subtitle": "TagLauncher",
+      "description": "Browse and launch apps by their Finder tags.",
+      "mode": "view",
+      "keywords": [
+        "launcher",
+        "applications",
+        "tags",
+        "categories",
+        "taglauncher"
+      ]
+    }
+  ],
+  "scripts": {
+    "build:native": "node scripts/build-native.mjs",
+    "build": "npm run build:native && ray build -e dist -o build/extension",
+    "dev": "npm run build:native && ray develop",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "check": "npm run build:native && npm run typecheck && npm test && ray build -e dist -o build/extension"
+  },
+  "dependencies": {
+    "@raycast/api": "2.12.0",
+    "react": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  },
+  "preferences": [
+    {
+      "name": "tagPrefix",
+      "type": "textfield",
+      "required": false,
+      "title": "Hide Tag Prefix",
+      "description": "Hide a prefix like app. in category names. All tags on apps stay visible.",
+      "placeholder": "Show full tag names"
+    }
+  ]
+}

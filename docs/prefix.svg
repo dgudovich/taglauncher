@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="308" viewBox="0 0 1080 308" role="img" aria-labelledby="title desc">
+  <title id="title">Shorter labels, same categories</title>
+  <desc id="desc">Only app.Design shortens. Music and app.Music remain distinct. Work keeps its name.</desc>
+  <rect width="1080" height="308" rx="22" fill="#161730"/>
+  <g font-family="Helvetica Neue,Arial,sans-serif" fill="#fafaff">
+    <g font-size="24" font-weight="600">
+      <text x="44" y="52">Full names</text>
+      <text x="44" y="194">Hide “app.”</text>
+    </g>
+    <path d="M44 154H1036" stroke="#424361"/>
+    <g font-size="22" text-anchor="middle">
+      <g fill="#203f47">
+        <rect x="44" y="73" width="230" height="54" rx="27"/>
+        <rect x="44" y="215" width="230" height="54" rx="27"/>
+      </g>
+      <text x="159" y="108" fill="#91f7d8">app.Design</text>
+      <text x="159" y="250" fill="#91f7d8">Design</text>
+      <g id="unchanged">
+        <rect x="298" y="73" width="230" height="54" rx="27" fill="#41365d"/>
+        <rect x="552" y="73" width="230" height="54" rx="27" fill="#41365d"/>
+        <rect x="806" y="73" width="230" height="54" rx="27" fill="#343650"/>
+        <text x="413" y="108" fill="#d2bbff">app.Music</text>
+        <text x="667" y="108" fill="#d2bbff">Music</text>
+        <text x="921" y="108">Work</text>
+      </g>
+      <g>
+        <rect x="298" y="215" width="230" height="54" rx="27" fill="#41365d"/>
+        <rect x="552" y="215" width="230" height="54" rx="27" fill="#41365d"/>
+        <rect x="806" y="215" width="230" height="54" rx="27" fill="#343650"/>
+        <text x="413" y="250" fill="#d2bbff">app.Music</text>
+        <text x="667" y="250" fill="#d2bbff">Music</text>
+        <text x="921" y="250">Work</text>
+      </g>
+    </g>
+  </g>
+</svg>

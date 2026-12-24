@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="tile" x2="0.8" y2="1"><stop stop-color="#292e50"/><stop offset="1" stop-color="#111329"/></linearGradient>
+<linearGradient id="mint" x2="1" y2="1"><stop stop-color="#bfffe0"/><stop offset="1" stop-color="#44e4d7"/></linearGradient></defs>
+<rect x="14" y="14" width="484" height="484" rx="117" fill="url(#tile)" stroke="#404261" stroke-width="4"/>
+<g transform="rotate(-45 256 256)">
+<path d="M92 250Q92 222 120 222H311L406 312 311 402H120Q92 402 92 374Z" fill="#8884ff"/>
+<path d="M92 204Q92 176 120 176H311L406 266 311 356H120Q92 356 92 328Z" fill="#33355a"/>
+<path d="M92 164Q92 136 120 136H310Q320 136 329 145L403 218Q420 235 403 252L329 325Q320 334 310 334H120Q92 334 92 306Z" fill="url(#mint)"/>
+<circle cx="334" cy="235" r="23" fill="#161c33"/>
+<path d="M158 191L239 235 158 279Z" fill="#161c33" stroke="#161c33" stroke-width="10" stroke-linejoin="round"/>
+</g>
+</svg>
